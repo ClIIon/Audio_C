@@ -1,0 +1,17 @@
+# Python 编译缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 虚拟环境
+venv/
+env/
+.venv/
+
+# 数据集
+Data/
+
+# 本地配置文件
+基于卷积神经网络的音乐风格识别-黎昊林-计算机科学与技术-深度学习-张晶晶.mp4
+封面.pptx
+字幕.docx
